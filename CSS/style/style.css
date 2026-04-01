@@ -1,0 +1,21 @@
+nav{
+    height: 100px;
+    border: 1px;
+    background-color: rgb(23, 201, 162);
+    padding: 20px;
+}
+  ul{
+    text-align: right;
+  }
+  li{
+    display: inline;
+    margin: 20px;
+    border: 2px solid black;
+    font-size: 30px;
+    padding: 5px;
+  }
+  li:hover{
+    background-color: black;
+    color: azure;
+    cursor: pointer;
+  }

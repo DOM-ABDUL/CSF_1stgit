@@ -1,0 +1,36 @@
+/* .container{
+    width: 800px;
+    height: 500px;
+    border: 3px solid cornflowerblue;
+    display: flex;
+    margin: 40px auto;
+    gap: 40px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+} */
+.box{
+    border: 2px solid crimson;
+        width: 250px;
+        /* color: solid red; */
+        margin: 200px auto;
+        height: 200px;
+        display: flex;
+        /* background-color:  red; */
+        justify-content: center;
+        align-items: center;
+        font-size:xx-large ;
+        font-weight: bold;
+        /* transform: scale(1); */
+        transform: skew(360deg, 180deg);
+        /* transform: translate(200px, 200px); */
+        transform: rotate(360deg);      
+        transition: 3s;
+        
+
+
+}
+.box:hover{
+    transform: rotate(720deg);
+}
